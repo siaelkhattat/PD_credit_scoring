@@ -1,0 +1,8 @@
+stages:
+  clean_data:
+    cmd: python src/data/clean_data.py
+    deps:
+    - data/raw/default_of_credit_card_clients.xls
+    - src/data/clean_data.py
+    outs:
+    - data/processed/default_of_credit_card_clients_cleaned.csv
