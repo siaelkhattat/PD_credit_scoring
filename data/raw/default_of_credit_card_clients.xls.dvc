@@ -1,0 +1,6 @@
+outs:
+- md5: 33009f4e0691ca26acd8e72819b1a21a
+  size: 5539328
+  isexec: true
+  hash: md5
+  path: default_of_credit_card_clients.xls
