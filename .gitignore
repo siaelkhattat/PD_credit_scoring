@@ -1,0 +1,26 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# IDE
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+.env.*
+credentials_DagsHub
+.dvc/config.local
+
+# MLflow local storage
+mlruns/
+mlartifacts/
+
+# Python tooling
+.pytest_cache/
