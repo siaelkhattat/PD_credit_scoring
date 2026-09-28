@@ -1,91 +1,270 @@
 {
     "shape": {
-        "rows": 30001,
+        "rows": 30000,
         "columns": 25
     },
     "columns": [
-        "Unnamed: 0",
-        "X1",
-        "X2",
-        "X3",
-        "X4",
-        "X5",
-        "X6",
-        "X7",
-        "X8",
-        "X9",
-        "X10",
-        "X11",
-        "X12",
-        "X13",
-        "X14",
-        "X15",
-        "X16",
-        "X17",
-        "X18",
-        "X19",
-        "X20",
-        "X21",
-        "X22",
-        "X23",
-        "Y"
+        "ID",
+        "LIMIT_BAL",
+        "SEX",
+        "EDUCATION",
+        "MARRIAGE",
+        "AGE",
+        "PAY_0",
+        "PAY_2",
+        "PAY_3",
+        "PAY_4",
+        "PAY_5",
+        "PAY_6",
+        "BILL_AMT1",
+        "BILL_AMT2",
+        "BILL_AMT3",
+        "BILL_AMT4",
+        "BILL_AMT5",
+        "BILL_AMT6",
+        "PAY_AMT1",
+        "PAY_AMT2",
+        "PAY_AMT3",
+        "PAY_AMT4",
+        "PAY_AMT5",
+        "PAY_AMT6",
+        "default payment next month"
     ],
     "dtypes": {
-        "Unnamed: 0": "object",
-        "X1": "object",
-        "X2": "object",
-        "X3": "object",
-        "X4": "object",
-        "X5": "object",
-        "X6": "object",
-        "X7": "object",
-        "X8": "object",
-        "X9": "object",
-        "X10": "object",
-        "X11": "object",
-        "X12": "object",
-        "X13": "object",
-        "X14": "object",
-        "X15": "object",
-        "X16": "object",
-        "X17": "object",
-        "X18": "object",
-        "X19": "object",
-        "X20": "object",
-        "X21": "object",
-        "X22": "object",
-        "X23": "object",
-        "Y": "object"
+        "ID": "int64",
+        "LIMIT_BAL": "int64",
+        "SEX": "int64",
+        "EDUCATION": "int64",
+        "MARRIAGE": "int64",
+        "AGE": "int64",
+        "PAY_0": "int64",
+        "PAY_2": "int64",
+        "PAY_3": "int64",
+        "PAY_4": "int64",
+        "PAY_5": "int64",
+        "PAY_6": "int64",
+        "BILL_AMT1": "int64",
+        "BILL_AMT2": "int64",
+        "BILL_AMT3": "int64",
+        "BILL_AMT4": "int64",
+        "BILL_AMT5": "int64",
+        "BILL_AMT6": "int64",
+        "PAY_AMT1": "int64",
+        "PAY_AMT2": "int64",
+        "PAY_AMT3": "int64",
+        "PAY_AMT4": "int64",
+        "PAY_AMT5": "int64",
+        "PAY_AMT6": "int64",
+        "default payment next month": "int64"
     },
     "missing_values": {
-        "Unnamed: 0": 0,
-        "X1": 0,
-        "X2": 0,
-        "X3": 0,
-        "X4": 0,
-        "X5": 0,
-        "X6": 0,
-        "X7": 0,
-        "X8": 0,
-        "X9": 0,
-        "X10": 0,
-        "X11": 0,
-        "X12": 0,
-        "X13": 0,
-        "X14": 0,
-        "X15": 0,
-        "X16": 0,
-        "X17": 0,
-        "X18": 0,
-        "X19": 0,
-        "X20": 0,
-        "X21": 0,
-        "X22": 0,
-        "X23": 0,
-        "Y": 0
+        "ID": 0,
+        "LIMIT_BAL": 0,
+        "SEX": 0,
+        "EDUCATION": 0,
+        "MARRIAGE": 0,
+        "AGE": 0,
+        "PAY_0": 0,
+        "PAY_2": 0,
+        "PAY_3": 0,
+        "PAY_4": 0,
+        "PAY_5": 0,
+        "PAY_6": 0,
+        "BILL_AMT1": 0,
+        "BILL_AMT2": 0,
+        "BILL_AMT3": 0,
+        "BILL_AMT4": 0,
+        "BILL_AMT5": 0,
+        "BILL_AMT6": 0,
+        "PAY_AMT1": 0,
+        "PAY_AMT2": 0,
+        "PAY_AMT3": 0,
+        "PAY_AMT4": 0,
+        "PAY_AMT5": 0,
+        "PAY_AMT6": 0,
+        "default payment next month": 0
     },
     "duplicate_rows": 0,
-    "unique_id_count": null,
-    "target_distribution": {},
-    "numeric_summary": {}
+    "unique_id_count": 30000,
+    "target_distribution": {
+        "0": 23364,
+        "1": 6636
+    },
+    "numeric_summary": {
+        "ID": {
+            "min": 1.0,
+            "max": 30000.0,
+            "mean": 15000.5,
+            "median": 15000.5,
+            "std": 8660.398374208891
+        },
+        "LIMIT_BAL": {
+            "min": 10000.0,
+            "max": 1000000.0,
+            "mean": 167484.32266666667,
+            "median": 140000.0,
+            "std": 129747.66156720239
+        },
+        "SEX": {
+            "min": 1.0,
+            "max": 2.0,
+            "mean": 1.6037333333333332,
+            "median": 2.0,
+            "std": 0.48912919609026045
+        },
+        "EDUCATION": {
+            "min": 0.0,
+            "max": 6.0,
+            "mean": 1.8531333333333333,
+            "median": 2.0,
+            "std": 0.7903486597207291
+        },
+        "MARRIAGE": {
+            "min": 0.0,
+            "max": 3.0,
+            "mean": 1.5518666666666667,
+            "median": 2.0,
+            "std": 0.5219696006132487
+        },
+        "AGE": {
+            "min": 21.0,
+            "max": 79.0,
+            "mean": 35.4855,
+            "median": 34.0,
+            "std": 9.217904068090188
+        },
+        "PAY_0": {
+            "min": -2.0,
+            "max": 8.0,
+            "mean": -0.0167,
+            "median": 0.0,
+            "std": 1.1238015279973348
+        },
+        "PAY_2": {
+            "min": -2.0,
+            "max": 8.0,
+            "mean": -0.13376666666666667,
+            "median": 0.0,
+            "std": 1.1971859730345533
+        },
+        "PAY_3": {
+            "min": -2.0,
+            "max": 8.0,
+            "mean": -0.1662,
+            "median": 0.0,
+            "std": 1.1968675684465735
+        },
+        "PAY_4": {
+            "min": -2.0,
+            "max": 8.0,
+            "mean": -0.22066666666666668,
+            "median": 0.0,
+            "std": 1.1691386224023375
+        },
+        "PAY_5": {
+            "min": -2.0,
+            "max": 8.0,
+            "mean": -0.2662,
+            "median": 0.0,
+            "std": 1.1331874060027483
+        },
+        "PAY_6": {
+            "min": -2.0,
+            "max": 8.0,
+            "mean": -0.2911,
+            "median": 0.0,
+            "std": 1.1499876256079027
+        },
+        "BILL_AMT1": {
+            "min": -165580.0,
+            "max": 964511.0,
+            "mean": 51223.3309,
+            "median": 22381.5,
+            "std": 73635.86057552956
+        },
+        "BILL_AMT2": {
+            "min": -69777.0,
+            "max": 983931.0,
+            "mean": 49179.07516666667,
+            "median": 21200.0,
+            "std": 71173.76878252835
+        },
+        "BILL_AMT3": {
+            "min": -157264.0,
+            "max": 1664089.0,
+            "mean": 47013.1548,
+            "median": 20088.5,
+            "std": 69349.38742703684
+        },
+        "BILL_AMT4": {
+            "min": -170000.0,
+            "max": 891586.0,
+            "mean": 43262.94896666666,
+            "median": 19052.0,
+            "std": 64332.85613391631
+        },
+        "BILL_AMT5": {
+            "min": -81334.0,
+            "max": 927171.0,
+            "mean": 40311.40096666667,
+            "median": 18104.5,
+            "std": 60797.15577026487
+        },
+        "BILL_AMT6": {
+            "min": -339603.0,
+            "max": 961664.0,
+            "mean": 38871.7604,
+            "median": 17071.0,
+            "std": 59554.10753674573
+        },
+        "PAY_AMT1": {
+            "min": 0.0,
+            "max": 873552.0,
+            "mean": 5663.5805,
+            "median": 2100.0,
+            "std": 16563.280354025766
+        },
+        "PAY_AMT2": {
+            "min": 0.0,
+            "max": 1684259.0,
+            "mean": 5921.1635,
+            "median": 2009.0,
+            "std": 23040.870402057237
+        },
+        "PAY_AMT3": {
+            "min": 0.0,
+            "max": 896040.0,
+            "mean": 5225.6815,
+            "median": 1800.0,
+            "std": 17606.961469803104
+        },
+        "PAY_AMT4": {
+            "min": 0.0,
+            "max": 621000.0,
+            "mean": 4826.076866666666,
+            "median": 1500.0,
+            "std": 15666.159744032007
+        },
+        "PAY_AMT5": {
+            "min": 0.0,
+            "max": 426529.0,
+            "mean": 4799.387633333334,
+            "median": 1500.0,
+            "std": 15278.30567914479
+        },
+        "PAY_AMT6": {
+            "min": 0.0,
+            "max": 528666.0,
+            "mean": 5215.502566666667,
+            "median": 1500.0,
+            "std": 17777.4657754353
+        },
+        "default payment next month": {
+            "min": 0.0,
+            "max": 1.0,
+            "mean": 0.2212,
+            "median": 0.0,
+            "std": 0.41506180569093337
+        }
+    }
 }

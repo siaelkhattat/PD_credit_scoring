@@ -10,10 +10,10 @@ stages:
       isexec: true
     - path: src/data/clean_data.py
       hash: md5
-      md5: 84bfcec3fc5a7fc3e1ec96559ccfbda1
-      size: 5356
+      md5: a666456e689d289dca751fe0c49ab53c
+      size: 12609
     outs:
     - path: data/processed/default_of_credit_card_clients_cleaned.csv
       hash: md5
-      md5: 47af66937ae5d06e9a3f6a1e649e9d2d
+      md5: c8fe19fb85935c5b69ad77dbf66f3dd6
       size: 2867208

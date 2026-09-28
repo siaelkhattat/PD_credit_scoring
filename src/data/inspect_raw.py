@@ -5,7 +5,8 @@ import numpy as np
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-
+EXPECTED_SHEET = "Data"
+EXPECTED_HEADER_ROW = 1
 RAW_FILE = PROJECT_ROOT / "data" / "raw" / "default_of_credit_card_clients.xls"
 REPORT_DIR = PROJECT_ROOT / "reports" / "data_quality"
 
@@ -66,7 +67,11 @@ def main() -> None:
 
     print(f"Loading: {RAW_FILE}")
 
-    df = pd.read_excel(RAW_FILE)
+    df = pd.read_excel(
+        RAW_FILE,
+        sheet_name=EXPECTED_SHEET,
+        header=EXPECTED_HEADER_ROW
+    )
 
     print("\n========== SHAPE ==========")
     print(df.shape)
