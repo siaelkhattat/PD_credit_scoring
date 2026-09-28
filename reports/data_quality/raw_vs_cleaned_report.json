@@ -1,0 +1,99 @@
+{
+    "shape": {
+        "raw_rows": 30000,
+        "cleaned_rows": 30000,
+        "raw_columns": 25,
+        "cleaned_columns": 25
+    },
+    "missing_values": {
+        "raw": 0,
+        "cleaned": 0
+    },
+    "id": {
+        "raw_unique": 30000,
+        "cleaned_unique": 30000,
+        "same_ids": true
+    },
+    "target": {
+        "raw_distribution": {
+            "0": 23364,
+            "1": 6636
+        },
+        "cleaned_distribution": {
+            "0": 23364,
+            "1": 6636
+        }
+    },
+    "education": {
+        "values_changed": 345,
+        "expected_mapping": {
+            "0": 4,
+            "5": 4,
+            "6": 4
+        },
+        "raw_distribution": {
+            "0": 14,
+            "1": 10585,
+            "2": 14030,
+            "3": 4917,
+            "4": 123,
+            "5": 280,
+            "6": 51
+        },
+        "cleaned_distribution": {
+            "1": 10585,
+            "2": 14030,
+            "3": 4917,
+            "4": 468
+        }
+    },
+    "marriage": {
+        "values_changed": 54,
+        "expected_mapping": {
+            "0": 3
+        },
+        "raw_distribution": {
+            "0": 54,
+            "1": 13659,
+            "2": 15964,
+            "3": 323
+        },
+        "cleaned_distribution": {
+            "1": 13659,
+            "2": 15964,
+            "3": 377
+        }
+    },
+    "unchanged_columns": {
+        "LIMIT_BAL": true,
+        "SEX": true,
+        "AGE": true,
+        "PAY_0": true,
+        "PAY_2": true,
+        "PAY_3": true,
+        "PAY_4": true,
+        "PAY_5": true,
+        "PAY_6": true,
+        "BILL_AMT1": true,
+        "BILL_AMT2": true,
+        "BILL_AMT3": true,
+        "BILL_AMT4": true,
+        "BILL_AMT5": true,
+        "BILL_AMT6": true,
+        "PAY_AMT1": true,
+        "PAY_AMT2": true,
+        "PAY_AMT3": true,
+        "PAY_AMT4": true,
+        "PAY_AMT5": true,
+        "PAY_AMT6": true
+    },
+    "modifications": {
+        "education_cells_changed": 345,
+        "marriage_cells_changed": 54,
+        "total_cells_changed": 399
+    },
+    "validation": {
+        "passed": true,
+        "conclusion": "Cleaning V1 performed exactly the expected EDUCATION and MARRIAGE transformations while preserving row count, IDs, target, PAY_* values, BILL_AMT* values and PAY_AMT* values."
+    }
+}
