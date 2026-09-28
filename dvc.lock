@@ -1,0 +1,19 @@
+schema: '2.0'
+stages:
+  clean_data:
+    cmd: python src/data/clean_data.py
+    deps:
+    - path: data/raw/default_of_credit_card_clients.xls
+      hash: md5
+      md5: 33009f4e0691ca26acd8e72819b1a21a
+      size: 5539328
+      isexec: true
+    - path: src/data/clean_data.py
+      hash: md5
+      md5: 84bfcec3fc5a7fc3e1ec96559ccfbda1
+      size: 5356
+    outs:
+    - path: data/processed/default_of_credit_card_clients_cleaned.csv
+      hash: md5
+      md5: 47af66937ae5d06e9a3f6a1e649e9d2d
+      size: 2867208
